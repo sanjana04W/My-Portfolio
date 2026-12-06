@@ -264,6 +264,12 @@ function initProjects() {
               ${proj.objectives}
             </p>
           ` : ''}
+          ${proj.projectStatus ? `
+            <h4 class="text-sm font-semibold uppercase tracking-wider text-gray-500 mb-2">Project Status</h4>
+            <p class="text-sm text-amber-700 dark:text-amber-300 bg-amber-500/10 border border-amber-500/20 rounded-xl px-4 py-2.5 leading-relaxed">
+              ${proj.projectStatus}
+            </p>
+          ` : ''}
         </div>
 
         <div class="mb-6">
